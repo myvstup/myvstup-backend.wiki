@@ -29,7 +29,12 @@ In case of speciality way :
 In case of field way:
 `{ 'userId'          : str,`
   `'cityName'        : str,`
-  `'fieldName'       : str }`
+  `'fieldName'       : str,`
+  `'subj1'           : {name: str, isTested: Boolean, score: num },`
+  `'subj2'           : {name: str, isTested: Boolean, score: num },`
+...
+  `'subj10'          : {name: str, isTested: Boolean, score: num },``
+ }`
 
 Response is : 
 `{
