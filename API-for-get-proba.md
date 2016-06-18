@@ -7,7 +7,7 @@ GET request is needed.
 Data should be in JSON in such way :
 
 In case of specialty way :
-{ 'userId'          : str, /n
+{ 'userId'          : str, \n
   'cityName'        : str,/n
   'uniName'         : str,/n
   'facultatyName'   : str,/n
