@@ -7,11 +7,11 @@ GET request is needed.
 Data should be in JSON in such way :
 
 In case of specialty way :
-{ 'userId'          : str,
-  'cityName'        : str,
-  'uniName'         : str,
-  'facultatyName'   : str,
-  'specialityName'  : str,
+{ 'userId'          : str,/n
+  'cityName'        : str,/n
+  'uniName'         : str,/n
+  'facultatyName'   : str,/n
+  'specialityName'  : str,/n
   'fieldName'       : str }
 
 In case of field way:
