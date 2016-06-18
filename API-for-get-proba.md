@@ -6,8 +6,20 @@ GET request is needed.
 
 Data should be in JSON in such way :
 
-In case of specialty way :
+In case of speciality way :
 `{ 'userId'          : str,`
+
+  `'subj1'           : {name: str, isTested: Boolean, score: num },`
+  `'subj2'           : {name: str, isTested: Boolean, score: num },`
+  `'subj3'           : {name: str, isTested: Boolean, score: num },`
+  `'subj4'           : {name: str, isTested: Boolean, score: num },`
+  `'subj5'           : {name: str, isTested: Boolean, score: num },`
+  `'subj6'           : {name: str, isTested: Boolean, score: num },`
+  `'subj7'           : {name: str, isTested: Boolean, score: num },`
+  `'subj8'           : {name: str, isTested: Boolean, score: num },`
+  `'subj9'           : {name: str, isTested: Boolean, score: num },`
+  `'subj10'           : {name: str, isTested: Boolean, score: num },`
+
   `'cityName'        : str,`
   `'uniName'         : str,`
   `'facultatyName'   : str,`
@@ -20,9 +32,13 @@ In case of field way:
   `'fieldName'       : str }`
 
 Response is : 
-`[ { 'userId' : str,`
-    `'cityName' : str,`
-    `'universityName' : str,`
-    `'facultatyName': str,`
-    `'specialityName': str,`
-    `'spec_score' : 'failScore' or 'uncertaintyScore' or 'middleScore' or 'succeedScore'}, ... ]`
+`{
+'userId' : str, 
+'specializations': [ { `
+      `'cityName' : str,`
+      `'universityName' : str,`
+      `'facultatyName': str,`
+      `'specialityName': str,`
+      `'specProbability' : num (-1, 0, 1, 2)
+      }, {...} ...]
+}`
