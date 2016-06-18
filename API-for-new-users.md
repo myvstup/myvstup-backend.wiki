@@ -2,4 +2,6 @@ After user insert his zno scores and press button which is defined the way how h
 
 End point : https://myvstup.herokuapp.com/api/v0/points
 
+POST request is needed
+
 Data should be in JSON format : {V. please add structure of data }
