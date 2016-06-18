@@ -9,16 +9,20 @@ Data should be in JSON in such way :
 In case of speciality way :
 > ``{ 'userId'          : str,``
 
->   ``'subj1'           : {name: str, isTested: Boolean, score: num },``
->   ``'subj2'           : {name: str, isTested: Boolean, score: num },``
->   ``'subj3'           : {name: str, isTested: Boolean, score: num },``
->   ``'subj4'           : {name: str, isTested: Boolean, score: num },``
->   ``'subj5'           : {name: str, isTested: Boolean, score: num },``
->   ``'subj6'           : {name: str, isTested: Boolean, score: num },``
->   ``'subj7'           : {name: str, isTested: Boolean, score: num },``
->   ``'subj8'           : {name: str, isTested: Boolean, score: num },``
->   ``'subj9'           : {name: str, isTested: Boolean, score: num },``
->   ``'subj10'          : {name: str, isTested: Boolean, score: num },``
+> ukr: { caption: 'Українська мова і література', isTested: true, score: num },
+> history: { caption: 'Історія України', isTested: false, score: num},
+> math: { caption: 'Математика', isTested: false, score: num},
+> biology: { caption: 'Біологія', isTested: false, score: num},
+> geography: { caption: 'Географія', isTested: false, score: num},
+> physics: { caption: 'Фізика', isTested: false, score: num},
+> chemistry: { caption: 'Хімія', isTested: false, score: num},
+> eng: { caption: 'Англійська мова', isTested: false, score: num},
+> es: { caption: 'Іспанська мова', isTested: false, score: num},
+> de: { caption: 'Німецька мова', isTested: false, score: num},
+> ru: { caption: 'Російська мова', isTested: false, score: num},
+> fr: { caption: 'Французька мова', isTested: false, score: num},
+
+> certificateScore: num,
 
 >   ``'cityName'        : str,``
 >   ``'uniName'         : str,``
