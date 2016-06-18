@@ -20,4 +20,4 @@ Data should be in JSON format : {
 
  }
 
-Response looks like { 'userId' : id string }
+Response looks like { 'userId' : str }
