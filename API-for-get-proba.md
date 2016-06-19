@@ -7,9 +7,9 @@ GET request is needed.
 Data should be in JSON in such way :
 
 In case of speciality way :
-     { 'userId'          : str,``
-`> ukr: { caption: 'Українська мова і література', isTested: true, score: num },`
-`> history: { caption: 'Історія України', isTested: false, score: num},`
+     { userId : str,
+       ukr: { caption: 'Українська мова і література', isTested: true, score: num },
+       history: { caption: 'Історія України', isTested: false, score: num},`
 `> math: { caption: 'Математика', isTested: false, score: num},`
 `> biology: { caption: 'Біологія', isTested: false, score: num},`
 `> geography: { caption: 'Географія', isTested: false, score: num},`
