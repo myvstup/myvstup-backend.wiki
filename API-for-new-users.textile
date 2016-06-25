@@ -6,7 +6,7 @@ POST request is needed
 
 Data should be in JSON format : 
 { userId   : str,
-subjects: [
+subjects: {
   ukr      : { caption: 'Українська мова і література', isTested: true, score: num },
   history  : { caption: 'Історія України', isTested: false, score: num},
   math     : { caption: 'Математика', isTested: false, score: num},
@@ -19,7 +19,7 @@ subjects: [
   de       : { caption: 'Німецька мова', isTested: false, score: num},
   ru       : { caption: 'Російська мова', isTested: false, score: num},
   fr       : { caption: 'Французька мова', isTested: false, score: num}
-]  
+}  
 certificateScore: num }
 
 Response looks like { 'userId' : str }
