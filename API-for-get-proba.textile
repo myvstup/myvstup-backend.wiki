@@ -6,22 +6,20 @@ GET request is needed.
 
 Data should be in JSON in such way :
 
-In case of speciality way :
 { userId : str,
   cityName        : str,
   uniName         : str,
   facultatyName   : str,
   specialityName  : str,
-  fieldName       : str }
-
-In case of field way:
-{ userId          : str,
-  cityName        : str,
-  fieldName       : str }
+  fieldName       : str,
+  certificateScore: num,
+  subjects        : { ukr: {
+                          caption: str
+                         isTested: boolean
+                            score: num },     ...}
 
 Response is : 
 `{
-'userId' : str, 
 'specializations': [ { `
       `'cityName' : str,`
       `'universityName' : str,`
