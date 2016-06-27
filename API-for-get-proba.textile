@@ -18,6 +18,8 @@ Data should be in JSON in such way :
                          isTested: boolean
                             score: num },     ...}
 
+
+___ ___ ___
 Response is : 
 `{
 'specializations': [ { `
