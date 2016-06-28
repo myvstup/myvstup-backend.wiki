@@ -22,12 +22,12 @@ Data should be in JSON in such way :
 ___ ___ ___
 Response is : 
 `{
-'specializations': [ { `
+'specializations': [ { 
       `'cityName' : str,`
       `'universityName' : str,`
       `'facultatyName': str,`
       `'specialityName': str,`
       `'specProbability' : num (-1, 0, 1, 2),
-      `'url': str`
+      `'url': str
       }, {...} ...]
 }`
