@@ -6,12 +6,13 @@ GET request is needed.
 
 Data should be in JSON in such way :
 
-{ userId : str,
+{ 
   cityName        : str,
   uniName         : str,
   facultatyName   : str,
   specialityName  : str,
   fieldName       : str,
+  addPoints       : num (0-20 or undefined),
   certificateScore: num,
   subjects        : { ukr: {
                           caption: str
