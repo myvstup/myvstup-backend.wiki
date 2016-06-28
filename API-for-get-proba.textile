@@ -27,6 +27,7 @@ Response is :
       `'universityName' : str,`
       `'facultatyName': str,`
       `'specialityName': str,`
-      `'specProbability' : num (-1, 0, 1, 2)
+      `'specProbability' : num (-1, 0, 1, 2),
+      `'url': str`
       }, {...} ...]
 }`
