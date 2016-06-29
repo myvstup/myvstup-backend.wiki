@@ -12,7 +12,7 @@ Data should be in JSON in such way :
   facultatyName   : str,
   specialityName  : str,
   fieldName       : str,
-  addPoints       : num (0-20 or undefined),
+  addPoints       : {hasAddPoints: boolean, score: num (0-20)},
   certificateScore: num,
   subjects        : { ukr: {
                           caption: str
