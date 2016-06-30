@@ -8,7 +8,7 @@ Data should be in JSON in such way :
 
 { 
   cityName        : str,
-  uniName         : str,
+  universityName  : str,
   facultatyName   : str,
   specialityName  : str,
   fieldName       : str,
