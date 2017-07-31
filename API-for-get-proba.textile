@@ -5,21 +5,24 @@ End point : https://herokuapp.com/api/v0/get_proba
 GET request is needed.
 
 Data should be in JSON in such way :
-
-{ 
-  cityName        : str,
-  universityName  : str,
-  facultatyName   : str,
-  specialityName  : str,
-  fieldName       : str,
+```
+{ cityName: str,
+  universityName: str,
+  facultatyName: str,
+  specialityName: str,
+  fieldName: str,
   hasOlimpicPoints: boolean,
   hasTrainingPoints: boolean,
   certificateScore: num,
-  subjects        : { ukr: {
-                          caption: str
-                         isTested: boolean
-                            score: num },     ...}
-
+  subjects        : { 
+      ukr: {
+          caption: str,
+          isTested: boolean,
+          score: num
+      }, ...
+  }
+}
+```
 
 ___ ___ ___
 Response is :
